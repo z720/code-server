@@ -95,7 +95,7 @@ RUN /tmp/nvm.sh && rm -f /tmp/nvm.sh
 # install node and npm
 RUN source $NVM_DIR/nvm.sh \
     && nvm install $NODE_VERSION \
-    && nvm install --lts --latest-npm \
+    && nvm install --lts \
     && nvm use --lts
 
 ENV NODE_PATH=$NVM_DIR/v$NODE_VERSION/lib/node_modules
