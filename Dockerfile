@@ -1,8 +1,8 @@
 ## Parametrized build
 # Code Server main version
-ARG CODESERVER_VERSION=4.149.1
-ARG NODE_VERSION=26.14.0
-ARG NVM_VERSION=0.41.0
+ARG CODESERVER_VERSION=4.151.0
+ARG NODE_VERSION=27.0.0-alpha.0.3.0
+ARG NVM_VERSION=0.42.0
 ARG MONGOSH_VERSION=2.6.0
 
 # Get NVM ##########################################################
